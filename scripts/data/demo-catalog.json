@@ -1,0 +1,129 @@
+{
+  "datasetVersion": "2026.11-v1",
+  "description": "StockPing v2.0 demo smartphone catalog for the demo merchant.",
+  "disclaimer": "Model names, storage options, RAM and official colour names reflect manufacturer launch specifications. PRICES AND STOCK QUANTITIES ARE ILLUSTRATIVE DEMO DATA ONLY: they are not real offers, retail prices or availability.",
+  "currency": "LKR",
+  "illustrative": {"price": true, "quantity": true},
+  "category": "Smartphones",
+  "stockLevels": {"outOfStock": "quantity 0", "lowStock": "quantity 1-3", "inStock": "quantity 4 or more"},
+  "attributeConventions": {
+    "storage": "Customer-facing capacity exactly as the AI extractor emits it: 128GB, 256GB, 512GB, 1TB.",
+    "color": "Normalised colour family used for search and customer phrasing (Black, White, Silver, Grey, Blue, Green, Pink, Purple, Gold, Orange, Titanium).",
+    "finish": "Official manufacturer colour name, shown to merchants and in disambiguation.",
+    "ram": "Manufacturer RAM for that storage configuration. Omitted for Apple, which does not publish RAM."
+  },
+  "skuFormat": "DEMO-<BRAND>-<MODEL>-<STORAGE>-<FINISH>",
+  "models": [
+    {"key": "SAM-S25U", "brand": "Samsung", "name": "Galaxy S25 Ultra", "variants": [
+      {"sku": "DEMO-SAM-S25U-256-TBLK", "storage": "256GB", "ram": "12GB", "finish": "Titanium Black", "color": "Black", "price": 389999, "quantity": 8},
+      {"sku": "DEMO-SAM-S25U-256-TSBL", "storage": "256GB", "ram": "12GB", "finish": "Titanium Silverblue", "color": "Blue", "price": 389999, "quantity": 2},
+      {"sku": "DEMO-SAM-S25U-512-TBLK", "storage": "512GB", "ram": "12GB", "finish": "Titanium Black", "color": "Black", "price": 429999, "quantity": 0},
+      {"sku": "DEMO-SAM-S25U-512-TGRY", "storage": "512GB", "ram": "12GB", "finish": "Titanium Gray", "color": "Grey", "price": 429999, "quantity": 5},
+      {"sku": "DEMO-SAM-S25U-1TB-TWSL", "storage": "1TB", "ram": "12GB", "finish": "Titanium Whitesilver", "color": "Silver", "price": 499999, "quantity": 1}
+    ]},
+    {"key": "SAM-S25P", "brand": "Samsung", "name": "Galaxy S25+", "variants": [
+      {"sku": "DEMO-SAM-S25P-256-NAVY", "storage": "256GB", "ram": "12GB", "finish": "Navy", "color": "Blue", "price": 299999, "quantity": 6},
+      {"sku": "DEMO-SAM-S25P-256-SLSH", "storage": "256GB", "ram": "12GB", "finish": "Silver Shadow", "color": "Silver", "price": 299999, "quantity": 0},
+      {"sku": "DEMO-SAM-S25P-512-ICBL", "storage": "512GB", "ram": "12GB", "finish": "Icyblue", "color": "Blue", "price": 339999, "quantity": 2}
+    ]},
+    {"key": "SAM-S25", "brand": "Samsung", "name": "Galaxy S25", "variants": [
+      {"sku": "DEMO-SAM-S25-128-NAVY", "storage": "128GB", "ram": "12GB", "finish": "Navy", "color": "Blue", "price": 239999, "quantity": 10},
+      {"sku": "DEMO-SAM-S25-128-SLSH", "storage": "128GB", "ram": "12GB", "finish": "Silver Shadow", "color": "Silver", "price": 239999, "quantity": 7},
+      {"sku": "DEMO-SAM-S25-256-MINT", "storage": "256GB", "ram": "12GB", "finish": "Mint", "color": "Green", "price": 259999, "quantity": 3},
+      {"sku": "DEMO-SAM-S25-256-ICBL", "storage": "256GB", "ram": "12GB", "finish": "Icyblue", "color": "Blue", "price": 259999, "quantity": 0}
+    ]},
+    {"key": "SAM-ZFOLD6", "brand": "Samsung", "name": "Galaxy Z Fold6", "variants": [
+      {"sku": "DEMO-SAM-ZFOLD6-256-SLSH", "storage": "256GB", "ram": "12GB", "finish": "Silver Shadow", "color": "Silver", "price": 549999, "quantity": 2},
+      {"sku": "DEMO-SAM-ZFOLD6-512-NAVY", "storage": "512GB", "ram": "12GB", "finish": "Navy", "color": "Blue", "price": 599999, "quantity": 0},
+      {"sku": "DEMO-SAM-ZFOLD6-512-PINK", "storage": "512GB", "ram": "12GB", "finish": "Pink", "color": "Pink", "price": 599999, "quantity": 1}
+    ]},
+    {"key": "SAM-A56", "brand": "Samsung", "name": "Galaxy A56 5G", "variants": [
+      {"sku": "DEMO-SAM-A56-128-AGRA", "storage": "128GB", "ram": "8GB", "finish": "Awesome Graphite", "color": "Black", "price": 129999, "quantity": 15},
+      {"sku": "DEMO-SAM-A56-256-AOLV", "storage": "256GB", "ram": "8GB", "finish": "Awesome Olive", "color": "Green", "price": 144999, "quantity": 3},
+      {"sku": "DEMO-SAM-A56-256-ALGY", "storage": "256GB", "ram": "8GB", "finish": "Awesome Light Gray", "color": "Grey", "price": 144999, "quantity": 0}
+    ]},
+    {"key": "APL-IP17P", "brand": "Apple", "name": "iPhone 17 Pro", "variants": [
+      {"sku": "DEMO-APL-IP17P-256-CORG", "storage": "256GB", "finish": "Cosmic Orange", "color": "Orange", "price": 449999, "quantity": 3},
+      {"sku": "DEMO-APL-IP17P-256-DBLU", "storage": "256GB", "finish": "Deep Blue", "color": "Blue", "price": 449999, "quantity": 0},
+      {"sku": "DEMO-APL-IP17P-512-SLVR", "storage": "512GB", "finish": "Silver", "color": "Silver", "price": 509999, "quantity": 5},
+      {"sku": "DEMO-APL-IP17P-1TB-DBLU", "storage": "1TB", "finish": "Deep Blue", "color": "Blue", "price": 569999, "quantity": 1}
+    ]},
+    {"key": "APL-IP17", "brand": "Apple", "name": "iPhone 17", "variants": [
+      {"sku": "DEMO-APL-IP17-256-BLCK", "storage": "256GB", "finish": "Black", "color": "Black", "price": 299999, "quantity": 9},
+      {"sku": "DEMO-APL-IP17-256-LVND", "storage": "256GB", "finish": "Lavender", "color": "Purple", "price": 299999, "quantity": 2},
+      {"sku": "DEMO-APL-IP17-256-SAGE", "storage": "256GB", "finish": "Sage", "color": "Green", "price": 299999, "quantity": 4},
+      {"sku": "DEMO-APL-IP17-512-MBLU", "storage": "512GB", "finish": "Mist Blue", "color": "Blue", "price": 359999, "quantity": 0}
+    ]},
+    {"key": "APL-IP16PM", "brand": "Apple", "name": "iPhone 16 Pro Max", "variants": [
+      {"sku": "DEMO-APL-IP16PM-256-DSTI", "storage": "256GB", "finish": "Desert Titanium", "color": "Gold", "price": 419999, "quantity": 2},
+      {"sku": "DEMO-APL-IP16PM-256-NTTI", "storage": "256GB", "finish": "Natural Titanium", "color": "Titanium", "price": 419999, "quantity": 5},
+      {"sku": "DEMO-APL-IP16PM-512-BKTI", "storage": "512GB", "finish": "Black Titanium", "color": "Black", "price": 469999, "quantity": 0}
+    ]},
+    {"key": "APL-IP16P", "brand": "Apple", "name": "iPhone 16 Pro", "variants": [
+      {"sku": "DEMO-APL-IP16P-128-BKTI", "storage": "128GB", "finish": "Black Titanium", "color": "Black", "price": 349999, "quantity": 6},
+      {"sku": "DEMO-APL-IP16P-256-WHTI", "storage": "256GB", "finish": "White Titanium", "color": "White", "price": 389999, "quantity": 1},
+      {"sku": "DEMO-APL-IP16P-256-DSTI", "storage": "256GB", "finish": "Desert Titanium", "color": "Gold", "price": 389999, "quantity": 0},
+      {"sku": "DEMO-APL-IP16P-512-NTTI", "storage": "512GB", "finish": "Natural Titanium", "color": "Titanium", "price": 439999, "quantity": 3}
+    ]},
+    {"key": "APL-IP16", "brand": "Apple", "name": "iPhone 16", "variants": [
+      {"sku": "DEMO-APL-IP16-128-BLCK", "storage": "128GB", "finish": "Black", "color": "Black", "price": 259999, "quantity": 12},
+      {"sku": "DEMO-APL-IP16-128-ULTM", "storage": "128GB", "finish": "Ultramarine", "color": "Blue", "price": 259999, "quantity": 4},
+      {"sku": "DEMO-APL-IP16-256-TEAL", "storage": "256GB", "finish": "Teal", "color": "Green", "price": 289999, "quantity": 0},
+      {"sku": "DEMO-APL-IP16-256-PINK", "storage": "256GB", "finish": "Pink", "color": "Pink", "price": 289999, "quantity": 2}
+    ]},
+    {"key": "APL-IP16E", "brand": "Apple", "name": "iPhone 16e", "variants": [
+      {"sku": "DEMO-APL-IP16E-128-BLCK", "storage": "128GB", "finish": "Black", "color": "Black", "price": 199999, "quantity": 7},
+      {"sku": "DEMO-APL-IP16E-256-WHIT", "storage": "256GB", "finish": "White", "color": "White", "price": 229999, "quantity": 0}
+    ]},
+    {"key": "GOO-P9P", "brand": "Google", "name": "Pixel 9 Pro", "variants": [
+      {"sku": "DEMO-GOO-P9P-128-OBSD", "storage": "128GB", "ram": "16GB", "finish": "Obsidian", "color": "Black", "price": 299999, "quantity": 5},
+      {"sku": "DEMO-GOO-P9P-256-PORC", "storage": "256GB", "ram": "16GB", "finish": "Porcelain", "color": "White", "price": 319999, "quantity": 4},
+      {"sku": "DEMO-GOO-P9P-256-RSQZ", "storage": "256GB", "ram": "16GB", "finish": "Rose Quartz", "color": "Pink", "price": 319999, "quantity": 1},
+      {"sku": "DEMO-GOO-P9P-512-HAZL", "storage": "512GB", "ram": "16GB", "finish": "Hazel", "color": "Green", "price": 359999, "quantity": 0}
+    ]},
+    {"key": "GOO-P9", "brand": "Google", "name": "Pixel 9", "variants": [
+      {"sku": "DEMO-GOO-P9-128-OBSD", "storage": "128GB", "ram": "12GB", "finish": "Obsidian", "color": "Black", "price": 229999, "quantity": 8},
+      {"sku": "DEMO-GOO-P9-128-WTGR", "storage": "128GB", "ram": "12GB", "finish": "Wintergreen", "color": "Green", "price": 229999, "quantity": 0},
+      {"sku": "DEMO-GOO-P9-256-PEON", "storage": "256GB", "ram": "12GB", "finish": "Peony", "color": "Pink", "price": 249999, "quantity": 2}
+    ]},
+    {"key": "GOO-P9A", "brand": "Google", "name": "Pixel 9a", "variants": [
+      {"sku": "DEMO-GOO-P9A-128-OBSD", "storage": "128GB", "ram": "8GB", "finish": "Obsidian", "color": "Black", "price": 159999, "quantity": 10},
+      {"sku": "DEMO-GOO-P9A-128-IRIS", "storage": "128GB", "ram": "8GB", "finish": "Iris", "color": "Purple", "price": 159999, "quantity": 3},
+      {"sku": "DEMO-GOO-P9A-256-PORC", "storage": "256GB", "ram": "8GB", "finish": "Porcelain", "color": "White", "price": 179999, "quantity": 0}
+    ]},
+    {"key": "XIA-15U", "brand": "Xiaomi", "name": "Xiaomi 15 Ultra", "variants": [
+      {"sku": "DEMO-XIA-15U-512-BLCK", "storage": "512GB", "ram": "16GB", "finish": "Black", "color": "Black", "price": 379999, "quantity": 3},
+      {"sku": "DEMO-XIA-15U-512-SLCR", "storage": "512GB", "ram": "16GB", "finish": "Silver Chrome", "color": "Silver", "price": 379999, "quantity": 0},
+      {"sku": "DEMO-XIA-15U-1TB-WHIT", "storage": "1TB", "ram": "16GB", "finish": "White", "color": "White", "price": 419999, "quantity": 1}
+    ]},
+    {"key": "XIA-15", "brand": "Xiaomi", "name": "Xiaomi 15", "variants": [
+      {"sku": "DEMO-XIA-15-256-BLCK", "storage": "256GB", "ram": "12GB", "finish": "Black", "color": "Black", "price": 249999, "quantity": 6},
+      {"sku": "DEMO-XIA-15-256-WHIT", "storage": "256GB", "ram": "12GB", "finish": "White", "color": "White", "price": 249999, "quantity": 0},
+      {"sku": "DEMO-XIA-15-512-GREN", "storage": "512GB", "ram": "12GB", "finish": "Green", "color": "Green", "price": 279999, "quantity": 2}
+    ]},
+    {"key": "XIA-14TP", "brand": "Xiaomi", "name": "Xiaomi 14T Pro", "variants": [
+      {"sku": "DEMO-XIA-14TP-256-TBLK", "storage": "256GB", "ram": "12GB", "finish": "Titan Black", "color": "Black", "price": 199999, "quantity": 5},
+      {"sku": "DEMO-XIA-14TP-512-TBLU", "storage": "512GB", "ram": "12GB", "finish": "Titan Blue", "color": "Blue", "price": 219999, "quantity": 0},
+      {"sku": "DEMO-XIA-14TP-512-TGRY", "storage": "512GB", "ram": "12GB", "finish": "Titan Gray", "color": "Grey", "price": 219999, "quantity": 2}
+    ]},
+    {"key": "XIA-RN13P5G", "brand": "Xiaomi", "name": "Redmi Note 13 Pro 5G", "variants": [
+      {"sku": "DEMO-XIA-RN13P5G-256-MBLK", "storage": "256GB", "ram": "8GB", "finish": "Midnight Black", "color": "Black", "price": 99999, "quantity": 14},
+      {"sku": "DEMO-XIA-RN13P5G-256-APRP", "storage": "256GB", "ram": "8GB", "finish": "Aurora Purple", "color": "Purple", "price": 99999, "quantity": 3},
+      {"sku": "DEMO-XIA-RN13P5G-512-OTEL", "storage": "512GB", "ram": "12GB", "finish": "Ocean Teal", "color": "Green", "price": 114999, "quantity": 0}
+    ]},
+    {"key": "ONE-13", "brand": "OnePlus", "name": "OnePlus 13", "variants": [
+      {"sku": "DEMO-ONE-13-256-BECL", "storage": "256GB", "ram": "12GB", "finish": "Black Eclipse", "color": "Black", "price": 249999, "quantity": 4},
+      {"sku": "DEMO-ONE-13-256-ARDN", "storage": "256GB", "ram": "12GB", "finish": "Arctic Dawn", "color": "White", "price": 249999, "quantity": 7},
+      {"sku": "DEMO-ONE-13-512-MOCN", "storage": "512GB", "ram": "16GB", "finish": "Midnight Ocean", "color": "Blue", "price": 279999, "quantity": 0}
+    ]},
+    {"key": "ONE-13R", "brand": "OnePlus", "name": "OnePlus 13R", "variants": [
+      {"sku": "DEMO-ONE-13R-256-NBNR", "storage": "256GB", "ram": "12GB", "finish": "Nebula Noir", "color": "Black", "price": 179999, "quantity": 6},
+      {"sku": "DEMO-ONE-13R-512-ASTR", "storage": "512GB", "ram": "16GB", "finish": "Astral Trail", "color": "Silver", "price": 199999, "quantity": 1}
+    ]},
+    {"key": "ONE-NORD4", "brand": "OnePlus", "name": "OnePlus Nord 4", "variants": [
+      {"sku": "DEMO-ONE-NORD4-256-OBMN", "storage": "256GB", "ram": "12GB", "finish": "Obsidian Midnight", "color": "Black", "price": 119999, "quantity": 9},
+      {"sku": "DEMO-ONE-NORD4-256-MRSL", "storage": "256GB", "ram": "12GB", "finish": "Mercurial Silver", "color": "Silver", "price": 119999, "quantity": 0},
+      {"sku": "DEMO-ONE-NORD4-512-OASG", "storage": "512GB", "ram": "16GB", "finish": "Oasis Green", "color": "Green", "price": 139999, "quantity": 2}
+    ]}
+  ]
+}

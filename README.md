@@ -152,11 +152,15 @@ python3 scripts/validate-messaging.py
 python3 scripts/validate-stage4.py
 # Stage 5 AI query extraction and end-to-end WhatsApp Scenario A acceptance.
 python3 scripts/validate-stage5.py
+# Demo catalog seeder: dataset validation, dry run, idempotent re-run and search/disambiguation.
+python3 scripts/validate-demo-seed.py
 
 # Remove leftovers of an interrupted validation run. Only harness-generated stockping-validation-<name>-<run>
 # projects match; projects with running containers are skipped unless --include-running is given.
 python3 scripts/validation_support.py --cleanup
 ```
+
+Demo catalog: 21 smartphone models / 69 variants in `scripts/data/demo-catalog.json`, applied idempotently by `scripts/seed-demo-catalog.py` (prices and stock are illustrative). See [docs/demo-catalog.md](docs/demo-catalog.md).
 
 Validation isolation (`scripts/validation_support.py`, `IsolatedStack`):
 
